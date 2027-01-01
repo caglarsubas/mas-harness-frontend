@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "planeon.r15.token-provenance/v1",
+  "sourceSchema": "design-ux.tokens/v1",
+  "bridgePath": "design/tokens/tokens.json",
+  "bridgeCommit": "e2b2a8baa3dc5a41b588ff66f5f77b8620fc4650",
+  "sourceSha256": "94c838bb10f06356e54cbf6a3b234cb1a241ddbae2a8a24e7b241fbbc8ed716c",
+  "tokenCount": 132
+}

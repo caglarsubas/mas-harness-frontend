@@ -1,0 +1,29 @@
+{
+  "format": "r15.token-export/v1",
+  "sourceSchema": "design-ux.tokens/v1",
+  "sourceSha256": "94c838bb10f06356e54cbf6a3b234cb1a241ddbae2a8a24e7b241fbbc8ed716c",
+  "bridgeCommit": "e2b2a8baa3dc5a41b588ff66f5f77b8620fc4650",
+  "generator": {
+    "path": "tools/token-export.mjs",
+    "sha256": "e6acf6ba7f8ae9e0cb626181cb1aef260c45c9263026b2f75ddc197486dd3644"
+  },
+  "counts": {
+    "surface": 12,
+    "plane": 10,
+    "semantic": 14,
+    "status": 68,
+    "type": 3,
+    "size": 4,
+    "space": 5,
+    "radius": 4,
+    "stroke": 2,
+    "motion": 3,
+    "breakpoint": 2,
+    "edge style": 5
+  },
+  "outputs": {
+    "packages/tokens/dist/tokens.css": "924e09a924b4dcf51b7e1e4097c915140c223a41c7b36c533ccd3a6d153de51b",
+    "packages/tokens/dist/tokens.js": "17ffc7368f8c055c96d103d392411f673d4b06996611f3a8f8195a5fc76b9004",
+    "packages/tokens/dist/tokens.d.ts": "81e4b5d75d5daa90f9d5bf2f9b2263b9540d6fa64b45534085268e5090cfcd8b"
+  }
+}
